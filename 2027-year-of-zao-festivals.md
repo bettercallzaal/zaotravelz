@@ -33,7 +33,7 @@ The campaign: 2026 closes the proof leg (ZAOstock, Devcon 8, Art Basel). 2027 ru
 ### Q4 - the anchor run
 | Event | Dates | Entry |
 |---|---|---|
-| **ZAOstock 2027** | Fall (month and place TBA) | OURS - year two, the circuit's home date |
+| **ZAOstock 2027** | Fall 2027, place to be announced | OURS - year two, the circuit's home date |
 | Token2049 Singapore | Oct | AFTER 2049 ecosystem |
 | ADE Amsterdam | Oct | official apps + DGTL co-programming |
 | Art Basel Miami | Dec | Crypto Nomads/BitBasel - third Basel appearance |
