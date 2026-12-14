@@ -33,10 +33,12 @@ The campaign: 2026 closes the proof leg (ZAOstock, Devcon 8, Art Basel). 2027 ru
 ### Q4 - the anchor run
 | Event | Dates | Entry |
 |---|---|---|
-| **ZAOstock 2027** | Oct | OURS - year two, the circuit's home date |
+| **ZAOstock 2027** | Fall 2027, place to be announced | OURS - year two, the circuit's home date |
 | Token2049 Singapore | Oct | AFTER 2049 ecosystem |
 | ADE Amsterdam | Oct | official apps + DGTL co-programming |
 | Art Basel Miami | Dec | Crypto Nomads/BitBasel - third Basel appearance |
+
+ZAOstock 2027's month is not set; it sits in Q4 as the anchor of the run.
 
 Pick per quarter: 1 anchor activation + 1-2 light-touch showcases. Full circuit is 12+ events; realistic execution is 6-8 with the T-45 playbook each.
 
